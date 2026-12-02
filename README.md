@@ -159,3 +159,16 @@ Tijdens het coderen heb ik twee verschillende versies van mijn homepage gemaakt.
 
  </details>
  </details>
+
+ <details>
+<summary> <h1> Sprint 2 </h1> </summary>
+
+<details>
+<summary> <h2>  Week 2 </h2> </summary>
+
+Wat is een wireflow en wat heb je er aan?
+Wat zijn dark UX patterns? Geef drie voorbeelden...
+Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component?
+
+</details>
+</details>
