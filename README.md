@@ -164,11 +164,26 @@ Tijdens het coderen heb ik twee verschillende versies van mijn homepage gemaakt.
 <summary> <h1> Sprint 2 </h1> </summary>
 
 <details>
-<summary> <h2>  Week 2 </h2> </summary>
+<summary> <h2>  Week 1 </h2> </summary>
 
-Wat is een wireflow en wat heb je er aan?
-Wat zijn dark UX patterns? Geef drie voorbeelden...
+<p><strong> De checkout vragen voor woensdag: </strong></p>
+
+Wat is een wireflow en wat heb je eraan?
+
+Een wireflow is een combinatie van een wireframe en een flowchart. Hiermee breng je in kaart welke stappen een gebruiker doorloopt binnen een website of app.
+
+Wat zijn dark UX patterns? Geef drie voorbeelden
+
+Dark UX patterns zijn ontwerpkeuzes waarbij de gebruiker bewust wordt misleid of gestuurd om een bepaalde keuze te maken die vooral voordelig is voor het bedrijf en niet voor de gebruiker zelf.
+Drie voorbeelden hiervan zijn:
+
+- Het accepteren van cookies makkelijker maken dan het weigeren ervan
+- Het makkelijk maken om een abonnement af te sluiten, maar moeilijk maken om het op te zeggen
+- Extra kosten die pas zichtbaar worden tijdens het afrekenen
+
 Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component?
+
+Als ontwerper moet je ervoor zorgen dat de gebruiker begrijpt waarvoor die toestemming geeft. Hierbij is het belangrijk dat de gebruiker zelf de vrijheid heeft om een keuze te maken, zonder beïnvloed of misleid te worden. Het accepteren en weigeren moet even makkelijk zijn. Daarnaast moet je rekening houden met de toegankelijkheid, privacy en de mogelijkheid om de toestemming achteraf aan te passen of in te trekken.
 
 </details>
 </details>
