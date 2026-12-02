@@ -172,7 +172,7 @@ In de ochtend heb ik wireframe en wire flows geschets van de app shein omddat he
 
 Later in de middag heb ik verschillende opdrachten gemaakt, ik heb geleerd wat een screen reader is en hoe ik het kan bedienenen. Ik heb paar shortcuts geleerd wat onder anderen hoe ik het kan aan zetten.
 
-<img src="./screenread-opdraht.png" alt="screenread opdracht" width="400">
+<img src="./screenread-opdraht.jpg" alt="screenread opdracht" width="400">
 
 <p><strong> De checkout vragen voor woensdag </strong></p>
 
