@@ -166,7 +166,15 @@ Tijdens het coderen heb ik twee verschillende versies van mijn homepage gemaakt.
 <details>
 <summary> <h2>  Week 1 </h2> </summary>
 
-<p><strong> De checkout vragen voor woensdag: </strong></p>
+<p><strong> Les woensdag</strong></p>
+
+In de ochtend heb ik wireframe en wire flows geschets van de app shein omddat het een app is met veel gebruikte dark patterns, ik heb met verschillende kleuren geschetst om de knoppen en flow duidelijk naar voren laten komen.
+
+Later in de middag heb ik verschillende opdrachten gemaakt, ik heb geleerd wat een screen reader is en hoe ik het kan bedienenen. Ik heb paar shortcuts geleerd wat onder anderen hoe ik het kan aan zetten.
+
+<img src="screenread-opdraht.png" alt="screenread opdracht" width="400">
+
+<p><strong> De checkout vragen voor woensdag </strong></p>
 
 Wat is een wireflow en wat heb je eraan?
 
