@@ -195,6 +195,24 @@ Ik vond dit goede feedback, omdat ik zelf vooral bezig was met het presenteren v
 <details>
 <summary> <h2>  Week 1 </h2> </summary>
 
+<p><strong> Les maandag</strong></p>
+
+Maandag voelde ik me helaas niet heel lekker in mij vel en was dus niet aanwezig bij de les. ik heb op de dlo omgaan met data doorgenomen en de checkout vragen beantwoordt.
+
+<strong> Check outvragen: </strong>
+
+Wat zijn HTML landmark role elements?
+
+Dit zijn HTML-elementen die structuur geven aan je website, zoals <header>, <nav>, <main> en <footer>. Hierdoor kan iemand die een screenreader gebruikt makkelijker door de website navigeren en bijvoorbeeld meteen naar de hoofdinhoud gaan.
+
+Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+
+Heading elementen zijn de verschillende kopjes op een website. Je begint met een <h1> als hoofdtitel, daarna gebruik je een <h2> voor de verschillende onderdelen en een <h3> voor de subkopjes. Het is belangrijk dat je geen niveaus overslaat. Dit heb ik ook toegepast op mijn eigen website.
+
+Hoe ga jij met cookies om?
+
+Ik accepteer eigenlijk best vaak cookies zonder te lezen waar ik precies toestemming voor geef, omdat ik meestal gewoon snel verder wil op een website. Door deze workshop ben ik me er meer bewust van geworden hoeveel gegevens je eigenlijk deelt zonder erbij stil te staan. Ik wil hier voortaan beter op letten. Ook vind ik het als ontwerper belangrijk dat je de gebruiker zelf laat kiezen en niet onbewust een bepaalde richting op stuurt.
+
 <p><strong> Les woensdag</strong></p>
 
 In de ochtend heb ik wireframe en wire flows geschets van de app shein omddat het een app is met veel gebruikte dark patterns, ik heb met verschillende kleuren geschetst om de knoppen en flow duidelijk naar voren laten komen.
@@ -222,5 +240,72 @@ Waar moet je als ontwerper rekening mee houden bij het maken van een human conse
 
 Als ontwerper moet je ervoor zorgen dat de gebruiker begrijpt waarvoor die toestemming geeft. Hierbij is het belangrijk dat de gebruiker zelf de vrijheid heeft om een keuze te maken, zonder beïnvloed of misleid te worden. Het accepteren en weigeren moet even makkelijk zijn. Daarnaast moet je rekening houden met de toegankelijkheid, privacy en de mogelijkheid om de toestemming achteraf aan te passen of in te trekken.
 
+<p><strong> De checkout vragen voor Vrijdag </strong></p>
+
+Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?
+
+Met HTML validatie controleer je of je HTML-code klopt en of er fouten in zitten. Dit is belangrijk omdat je soms fouten in je code hebt die je niet meteen terugziet op je website. Met een HTML validator kan je deze fouten opsporen en verbeteren.
+
+Welke dingen vielen je op?
+
+Wat mij vooral opviel, is dat je website gewoon kan werken terwijl je HTML niet helemaal klopt. Ik merk dat ik zelf vaak meer bezig ben met hoe mijn website eruitziet dan met hoe mijn code is opgebouwd. Hier wil ik meer op gaan letten.
+
+Welke feedback heb je ontvangen tijdens het gesprek met je docenten?
+
+Ik heb als feedback gekregen dat ik mijn CSS beter moet nesten, omdat ik veel codes gebruik die ik eigenlijk kan samenvoegen. Daarnaast heb ik feedback gekregen op mijn vormgeving. Mijn website was nog te simpel en straalde weinig sfeer uit. Een kaars geeft sfeer aan een kamer en dat moet ook terugkomen in mijn website. Ik wil daarom opnieuw gaan schetsen en meer experimenteren met de vormgeving van mijn website.
+
+<p><strong> Practicum toepassen</strong></p>
+
+In het weekend heb ik de practica van Sanne en Vasilis toegepast op mijn eigen website. Hoewel de practica niet verplicht zijn, vond ik ze wel interessant en wilde ik kijken wat ik ermee kon doen op mijn eigen website. Door middel van het practicum van Vasilis heb ik een contactformulier gemaakt. Ik vond het vooral leuk dat je met alleen HTML en CSS ervoor kan zorgen dat het formulier van kleur verandert wanneer de gebruiker de velden goed heeft ingevuld. Ik heb hiervoor de kleuren uit mijn eigen styleguide gebruikt. Het formulier kan op dit moment nog geen berichten versturen.
+Het practicum van Sanne ging over Grid en Grid Areas. Dit kwam voor mij goed van pas, omdat ik veel foto's op mijn website heb. Ik heb hiermee geëxperimenteerd en het uiteindelijk toegepast bij mijn homepagina, collecties, ons verhaal en maakproces. Door middel van Grid Areas kan ik makkelijker bepalen waar ik mijn foto's en teksten wil hebben. Ook kan ik met media queries de indeling aanpassen voor verschillende schermformaten. Ik merk dat ik coderen steeds leuker begin te vinden, vooral omdat ik steeds meer technieken leer waarmee ik mijn eigen ideeën kan uitwerken. En het verschil meteen terug zie.
+
 </details>
+<details>
+<summary> <h2>  Week 2 </h2> </summary>
+
+<p><strong> Les van maandag</strong></p>
+
+Tijdens de tweede Bi-weekly Geek werden we verdeeld in groepjes. Elk groepje kreeg een hoofdvraag waarvoor we vijf deelvragen moesten bedenken. Onze hoofdvraag was: Kan een machine onderscheid maken tussen informatie, propaganda en desinformatie? Nadat we onze deelvragen hadden bedacht, hebben we de opdrachten met elkaar gewisseld. Het andere groepje moest passende onderzoeksmethodes bedenken voor onze deelvragen en wij moesten hetzelfde doen voor hun deelvragen.
+Ik vond dit een leuke opdracht, omdat we samen moesten nadenken over welke onderzoeksmethode het beste aansluit bij welke vraag en waarom. Daarnaast vond ik het onderwerp zelf ook interessant, omdat ik zelf regelmatig gebruikmaak van AI. Het heeft me meer laten nadenken over hoe betrouwbaar de informatie is die AI geeft en dat je niet zomaar alles moet aannemen wat AI zegt.
+
+<img src="./readme-images/biweekly.jpeg" alt="Bi-weekly Geek 2 onderzoeksopdracht">
+
+<img src="./readme-images/biweekly2.jpeg" alt="Bi-weekly Geek 2 deelvragen en onderzoeksmethodes">
+
+<p><strong> Toegankelijkheid testen </strong></p>
+
+Tijdens deze les hebben we elkaars websites getest op toegankelijkheid aan de hand van de WCAG checklist. Hierbij hebben we onder andere gekeken of onze websites te bedienen zijn met alleen het toetsenbord. Uit deze test kwam naar voren dat ik nog geen skip link had toegevoegd aan mijn website. Ook was mijn focus mode nog best basic en maakte het weinig verschil met mijn normale website.
+Ik heb naar aanleiding hiervan een skip link toegevoegd, zodat de gebruiker de navigatie kan overslaan en meteen naar de inhoud kan gaan. Ook heb ik mijn focus mode verder uitgewerkt door animaties, opvallende kleuren en decoratieve effecten weg te halen wanneer deze aanstaat. Ik vond deze test vooral handig omdat ik hierdoor achter dingen ben gekomen waar ik zelf tijdens het ontwerpen niet bij stil had gestaan. Ik merk dat ik vaak vanuit mijn eigen ervaring ontwerp, terwijl niet iedereen een website op dezelfde manier gebruikt als ik.
+
+<p><strong> De checkout vragen voor Maandag </strong></p>
+
+Waar staat WCAG en A11y voor?
+
+WCAG staat voor Web Content Accessibility Guidelines. Dit zijn richtlijnen die je kan gebruiken om je website toegankelijker te maken. A11y is een afkorting van Accessibility, waarbij de 11 staat voor het aantal letters tussen de A en de Y.
+
+Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?
+
+Ik vind het gebruik van een screenreader zelf een stuk lastiger. Met alleen een toetsenbord kan ik nog zien wat ik aan het doen ben. Bij een screenreader moet ik echt goed luisteren en weten welke toetsen ik moet gebruiken. Ik ben dit natuurlijk ook niet gewend. Ik moet vooral nog oefenen met de verschillende shortcuts van VoiceOver.
+
+Met welke beperking rekening houden vind je het meest lastig? Vind je dat je beperkt wordt in wat je kunt ontwerpen?
+
+Ik vind het vooral lastig om rekening te houden met mensen die slechtziend of kleurenblind zijn. Mijn website bestaat namelijk voornamelijk uit foto's en ik vind het zelf leuk om met verschillende kleuren te werken. Ik heb niet het gevoel dat ik hierdoor beperkt word in mijn creativiteit, maar ik moet wel meer nadenken over de keuzes die ik maak. Een voorbeeld hiervan is mijn focus mode. Hierdoor kan ik mijn website zo vormgeven als ik zelf wil, maar geef ik de gebruiker ook de mogelijkheid om voor een rustigere versie te kiezen. Hetzelfde geldt voor de animatie bij mijn geuren, die de gebruiker zelf kan pauzeren.
+
+<p><strong> Les van woensdag </strong></p>
+
+Woensdag ben ik vooral bezig geweest met het afmaken van mijn website en het verwerken van de laatste feedback. Ik heb mijn vormgeving aangepast, mijn focus mode verbeterd en mijn CSS beter genest. Ik ben zelf heel blij met het eindresultaat, vooral als ik terugkijk naar mijn eerste versie en hoeveel ik in de afgelopen weken heb geleerd.
+
+<p><strong> Hulp bronnen </strong></p>
+
+Extra bronnen uitgezocht die mij hebben geholpen met mijn css:
+
+https://www.w3schools.com/accessibility/accessibility_skip_links.php
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations/Using?
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-play-state
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:valid
+</detail>
+
 </details>
