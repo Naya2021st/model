@@ -9,7 +9,6 @@
     <title>Naya's Candle</title>
 
     <link rel="stylesheet" href="./css/normal.css" />
-
     <script
       data-page="https://naya404.nl"
       src="./scripts/main.js"
@@ -18,6 +17,8 @@
   </head>
 
   <body>
+    <a href="#inhoud" id="skiplink">Direct naar de inhoud</a>
+
     <header>
       <a href="index.html">Naya's Candle</a>
 
@@ -25,49 +26,639 @@
         <ul>
           <li><a href="#home">Home</a></li>
           <li><a href="#collecties">Collecties</a></li>
-          <li><a href="#over-mij">Over mij</a></li>
+          <li><a href="#ons-verhaal">Ons verhaal</a></li>
           <li><a href="#maakproces">Maakproces</a></li>
+          <li><a href="#geuren">Geuren</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
 
       <input type="checkbox" id="lichtknop" />
-
       <label for="lichtknop">
         <span>Lights off</span>
         <span>Lights on</span>
       </label>
+
+      <input type="checkbox" id="focusknop" />
+      <label for="focusknop">
+        Focus mode:
+        <span>uit</span>
+        <span>✓ aan</span>
+      </label>
     </header>
 
-    <main>
+    <main id="inhoud" tabindex="-1">
       <section id="home">
-        <h1>Mijn showroom van handgemaakte kaarsen</h1>
+        <h1>Sfeer in elke kaars</h1>
+        <p>
+          Mijn showroom van handgemaakte kaarsen.
+          <em>Samen bedacht, samen gemaakt.</em>
+        </p>
+        <img
+          src="./images/introkaars.jpg"
+          alt="Hartvormige kaars in een glas naast rode rozen"
+        />
+      </section>
 
-        <ul class="categorieen" id="collecties">
+      <section id="collecties">
+        <h2>Collecties</h2>
+
+        <ul class="categorieen">
           <li>
-            <h2>Drank</h2>
-            <img src="./images/wiskey.JPG" alt="Whiskeykaarsen" />
+            <details>
+              <summary>
+                <h3>Kerst</h3>
+                <img src="./images/kerstcollectie.JPG" alt="" />
+              </summary>
+
+              <section>
+                <img
+                  src="./images/kerstfotos/Foto1.JPG"
+                  alt="Witte kerstkaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/kerstfotos/Foto2.JPG"
+                  alt="Kaars met kerstdecoratie"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/kerstfotos/Foto3.JPG"
+                  alt="Groene kerstboomkaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/kerstfotos/Foto4.JPG"
+                  alt="Kerstboomkaarsen op een schaal"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/kerstfotos/Foto5.JPG"
+                  alt="Groene kerstboomkaars"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/kerstfotos/Foto6.JPG"
+                  alt="Kerstkaarsen bij een versierde kerstboom"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/kerstfotos/Foto7.JPG"
+                  alt="Rode kaarsen in een kerststuk"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/kerstfotos/Foto8.JPG"
+                  alt="Kerststuk met rode kaarsen"
+                  loading="lazy"
+                />
+              </section>
+            </details>
           </li>
 
           <li>
-            <h2>Ramadan</h2>
-            <img src="./images/ramadan.JPG" alt="Ramadankaarsen" />
+            <details>
+              <summary>
+                <h3>Drank</h3>
+                <img src="./images/drankcollectie.JPG" alt="" />
+              </summary>
+
+              <section>
+                <img
+                  src="./images/drankfotos/Foto1.JPG"
+                  alt="Kaars geïnspireerd op een drankje"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/drankfotos/Foto2.JPG"
+                  alt="Drankkaars in een glas"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/drankfotos/Foto3.JPG"
+                  alt="Whiskeykaarsen naast drankflessen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/drankfotos/Foto4.JPG"
+                  alt="Verschillende drankkaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/drankfotos/Foto5.JPG"
+                  alt="Handgemaakte drankkaars"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/drankfotos/Foto6.JPG"
+                  alt="Kleurrijke drankkaarsen"
+                  loading="lazy"
+                />
+              </section>
+            </details>
           </li>
 
           <li>
-            <h2>Pasen</h2>
-            <img src="./images/pasen.JPG" alt="Paaskaarsen" />
+            <details>
+              <summary>
+                <h3>Bloemen</h3>
+                <img src="./images/bloemencollectie.JPG" alt="" />
+              </summary>
+
+              <section>
+                <img
+                  src="./images/bloemenfotos/Foto1.JPG"
+                  alt="Boeket van bloemenkaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/bloemenfotos/Foto2.JPG"
+                  alt="Kaars in de vorm van een bloem"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/bloemenfotos/Foto3.JPG"
+                  alt="Bloemenkaarsen op een ronde ondergrond"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/bloemenfotos/Foto4.jpeg"
+                  alt="Bloemvormige kaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/bloemenfotos/Foto5.JPG"
+                  alt="Boeket met lichte bloemenkaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/bloemenfotos/Foto6.JPG"
+                  alt="Kleurrijk kaarsenboeket"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/bloemenfotos/Foto7.JPG"
+                  alt="Boeket met rode bloemenkaarsen"
+                  loading="lazy"
+                />
+              </section>
+            </details>
           </li>
+
           <li>
-            <h2>Kerst</h2>
-            <img src="./images/kerst.JPG" alt="Kerstkaarsen" />
+            <details>
+              <summary>
+                <h3>Ramadan</h3>
+                <img src="./images/ramadancollectie.JPG" alt="" />
+              </summary>
+
+              <section>
+                <img
+                  src="./images/ramadanfotos/Foto1.JPG"
+                  alt="Ramadankaarsen met decoratie"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/ramadanfotos/Foto2.JPG"
+                  alt="Ramadancollectie met gouden details"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/ramadanfotos/Foto3.JPG"
+                  alt="Paarse ramadankaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/ramadanfotos/Foto4.JPG"
+                  alt="Blauwe ramadankaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/ramadanfotos/Foto5.JPG"
+                  alt="Donkerkleurige ramadankaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/ramadanfotos/Foto6.JPG"
+                  alt="Roze ramadankaarsen"
+                  loading="lazy"
+                />
+              </section>
+            </details>
+          </li>
+
+          <li>
+            <details>
+              <summary>
+                <h3>Pasen</h3>
+                <img src="./images/pasencollectie.JPG" alt="" />
+              </summary>
+
+              <section>
+                <img
+                  src="./images/pasenfotos/Foto1.JPG"
+                  alt="Gele paaskaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/pasenfotos/Foto2.JPG"
+                  alt="Paaskaarsen met voorjaarsdecoratie"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/pasenfotos/Foto3.JPG"
+                  alt="Paaskaarsen in pastelkleuren"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/pasenfotos/Foto4.JPG"
+                  alt="Kleurrijke paascollectie"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/pasenfotos/Foto5.jpeg"
+                  alt="Verschillende handgemaakte paaskaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/pasenfotos/Foto6.JPG"
+                  alt="Uitgestalde paaskaarsen"
+                  loading="lazy"
+                />
+              </section>
+            </details>
+          </li>
+
+          <li>
+            <details>
+              <summary>
+                <h3>Christelijk</h3>
+                <img src="./images/christcollectie.JPG" alt="" />
+              </summary>
+
+              <section>
+                <img
+                  src="./images/christfotos/Foto1.JPG"
+                  alt="Christelijke kaarsen met decoratie"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/christfotos/Foto2.JPG"
+                  alt="Kaarsen met bloemen en christelijke symbolen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/christfotos/Foto3.JPG"
+                  alt="Christelijke kaarsen in verschillende kleuren"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/christfotos/Foto4.JPG"
+                  alt="Uitgestalde christelijke kaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/christfotos/Foto5.jpeg"
+                  alt="Goudkleurige christelijke kaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/christfotos/Foto6.JPG"
+                  alt="Christelijke kaarsen in glazen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/christfotos/Foto7.JPG"
+                  alt="Kaarsen met religieuze afbeeldingen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/christfotos/Foto8.JPG"
+                  alt="Kaarsen in religieuze vormen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/christfotos/Foto9.JPG"
+                  alt="Kaars in de vorm van een kruis"
+                  loading="lazy"
+                />
+              </section>
+            </details>
+          </li>
+
+          <li>
+            <details>
+              <summary>
+                <h3>Baby</h3>
+                <img src="./images/babycollectie.JPG" alt="" />
+              </summary>
+
+              <section>
+                <img
+                  src="./images/babyfotos/Foto1.JPG"
+                  alt="Roze en blauwe babykaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/babyfotos/Foto2.JPG"
+                  alt="Lichtgekleurde babykaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/babyfotos/Foto3.JPG"
+                  alt="Babykaarsen in verschillende vormen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/babyfotos/Foto4.JPG"
+                  alt="Kleurrijke babykaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/babyfotos/Foto5.JPG"
+                  alt="Blauwe babykaarsen met decoratie"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/babyfotos/Foto6.JPG"
+                  alt="Roze babykaars op een schaal"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/babyfotos/Foto7.JPG"
+                  alt="Blauwe babykaars op een schaal"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/babyfotos/Foto8.JPG"
+                  alt="Roze handgemaakte babykaars"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/babyfotos/Foto9.JPG"
+                  alt="Verzameling blauwe babykaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/babyfotos/Foto10.JPG"
+                  alt="Verzameling roze babykaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/babyfotos/Foto11.JPG"
+                  alt="Detail van een roze babykaars"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/babyfotos/Foto12.JPG"
+                  alt="Detail van een blauwe babykaars"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/babyfotos/Foto13.JPG"
+                  alt="Uitgestalde babycollectie"
+                  loading="lazy"
+                />
+              </section>
+            </details>
+          </li>
+
+          <li>
+            <details>
+              <summary>
+                <h3>Valentijn</h3>
+                <img src="./images/valentijncollectie.JPG" alt="" />
+              </summary>
+
+              <section>
+                <img
+                  src="./images/valentijnfotos/Foto1.JPG"
+                  alt="Rode valentijnskaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/valentijnfotos/Foto2.JPG"
+                  alt="Hartvormige kaars met rode decoratie"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/valentijnfotos/Foto3.JPG"
+                  alt="Valentijnskaars naast rode rozen"
+                  loading="lazy"
+                />
+              </section>
+            </details>
+          </li>
+
+          <li>
+            <details>
+              <summary>
+                <h3>Koningsdag</h3>
+                <img src="./images/koningsdagcollectie.JPG" alt="" />
+              </summary>
+
+              <section>
+                <img
+                  src="./images/koningsdagfotos/Foto1.JPG"
+                  alt="Kleurrijke kaarsen op de koningsdagmarkt"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/koningsdagfotos/Foto2.JPG"
+                  alt="Uitgestalde kaarsen op een markttafel"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/koningsdagfotos/Foto3.JPG"
+                  alt="Overzicht van de kaarsenkraam"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/koningsdagfotos/Foto4.JPG"
+                  alt="Verschillende kaarsen op Koningsdag"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/koningsdagfotos/Foto5.JPG"
+                  alt="Kaarsenkraam op straat"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/koningsdagfotos/Foto6.JPG"
+                  alt="Kleurrijke kaarsencollecties op de markt"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/koningsdagfotos/Foto7.JPG"
+                  alt="Presentatie van handgemaakte kaarsen"
+                  loading="lazy"
+                />
+                <img
+                  src="./images/koningsdagfotos/Foto8.JPG"
+                  alt="Detail van kleurrijke kaarsen"
+                  loading="lazy"
+                />
+              </section>
+            </details>
           </li>
         </ul>
-        <figure class="hoofdkaars">
+      </section>
+
+      <section id="ons-verhaal">
+        <h2>Ons verhaal</h2>
+
+        <article>
+          <h3>Hi, ik ben Naya!</h3>
+
+          <p>
+            Samen met mijn moeder maak ik handgemaakte kaarsen. We vinden het
+            allebei leuk om creatief bezig te zijn en proberen steeds weer iets
+            nieuws te maken. We experimenteren veel met verschillende vormen,
+            kleuren en geuren, waardoor we inmiddels best veel verschillende
+            collecties hebben.
+          </p>
+
+          <p>
+            Het leukste vind ik dat we dit samen doen. Van het bedenken van
+            nieuwe ideeën en het maken van de kaarsen tot het voorbereiden van
+            onze kraampjes op verschillende markten.
+          </p>
+
+          <p>
+            Omdat we door de tijd heen zoveel verschillende kaarsen hebben
+            gemaakt, wilde ik een eigen plekje creëren waar we al onze creaties
+            kunnen laten zien. Vandaar deze showroom, waarin ik jullie graag een
+            kijkje geef in wat wij samen maken!
+          </p>
+        </article>
+
+        <img
+          src="./images/overmij.jpeg"
+          alt="Naya achter haar kraam met handgemaakte kaarsen op de kerstmarkt"
+          loading="lazy"
+        />
+      </section>
+
+      <section id="maakproces">
+        <h2>Van idee tot kaars</h2>
+        <p>Een kijkje in ons maakproces.</p>
+
+        <article>
           <img
-            src="./images/Hoofdkaars.JPG"
-            alt="Mijn handgemaakte paaskaarsen"
+            src="./images/Bedenken.JPG"
+            alt="Het bepalen van de indeling en plaatsing van de kaarsen"
+            loading="lazy"
           />
-        </figure>
+          <h3>01. Bedenken</h3>
+          <p>
+            Voordat we beginnen met het maken van de kaarsen, kijken we eerst
+            naar de afmetingen en de indeling. We bepalen welke vormen en
+            kleuren we willen gebruiken en waar alles uiteindelijk moet komen te
+            staan.
+          </p>
+        </article>
+
+        <article>
+          <img
+            src="./images/Maken.jpg"
+            alt="Een kaars tijdens het maakproces"
+            loading="lazy"
+          />
+          <h3>02. Maken</h3>
+          <p>
+            Zodra we tevreden zijn met ons idee, beginnen we met het maken van
+            de kaarsen. We gaan aan de slag met het kaarsvet, de kleuren, geuren
+            en de verschillende vormen die we hebben uitgekozen.
+          </p>
+        </article>
+
+        <article>
+          <img
+            src="./images/Afwerken.jpg"
+            alt="Het eindresultaat van een afgewerkte kaarsencreatie"
+            loading="lazy"
+          />
+          <h3>03. Afwerken</h3>
+          <p>
+            Als laatste werken we alles netjes af. We kijken of alles goed op
+            zijn plek staat, voegen de laatste details toe en zorgen ervoor dat
+            het eindresultaat eruitziet zoals we het voor ogen hadden.
+          </p>
+        </article>
+      </section>
+
+      <section id="geuren">
+        <h2>Onze geuren</h2>
+        <p>
+          Naast verschillende vormen en kleuren experimenteren we ook graag met
+          geuren. Van zoet en bloemig tot fris en warm. Een geur voor ieder
+          moment!
+        </p>
+
+        <input type="checkbox" id="geurknop" />
+        <label for="geurknop">
+          <span>Animatie pauzeren</span>
+          <span>Animatie afspelen</span>
+        </label>
+
+        <ul>
+          <li>Vanille</li>
+          <li>Kaneel</li>
+          <li>Rozen</li>
+          <li>Miss Dior parfum</li>
+          <li>Jasmijn</li>
+          <li>Kokos</li>
+          <li>Rum</li>
+          <li>Aardbei</li>
+          <li>Lavendel</li>
+          <li>Citroen</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2 lang="en">Let's stay in touch!</h2>
+        <p>
+          Heb je een vraag, een leuk idee of wil je gewoon iets kwijt? We horen
+          graag van je!
+        </p>
+
+        <form method="post">
+          <fieldset>
+            <legend>Jouw berichtje</legend>
+
+            <label>
+              Naam *
+              <input type="text" name="naam" autocomplete="name" required />
+            </label>
+
+            <label>
+              E-mailadres *
+              <input type="email" name="mail" autocomplete="email" required />
+            </label>
+
+            <label>
+              Bericht *
+              <textarea name="bericht" required></textarea>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Even checken</legend>
+
+            <label>
+              <input type="checkbox" name="toestemming" required />
+              Ik ga ermee akkoord dat mijn gegevens worden gebruikt om mijn
+              bericht te beantwoorden.
+            </label>
+          </fieldset>
+
+          <p>Binnenkort kun je ons ook via dit formulier bereiken.</p>
+          <button type="submit" disabled>Verstuur bericht</button>
+        </form>
+
+        <p>Liever contact via Instagram?</p>
+        <a href="https://www.instagram.com/nayas.candle/">@nayas.candle</a>
+        <p>Met liefde handgemaakt</p>
       </section>
     </main>
 
