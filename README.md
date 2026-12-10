@@ -301,7 +301,7 @@ Extra bronnen uitgezocht die mij hebben geholpen met mijn css:
 
 https://www.w3schools.com/accessibility/accessibility_skip_links.php
 
-https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations/Using?
+https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations/Using
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-play-state
 
