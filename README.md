@@ -203,11 +203,11 @@ Maandag voelde ik me helaas niet heel lekker in mij vel en was dus niet aanwezig
 
 Wat zijn HTML landmark role elements?
 
-Dit zijn HTML-elementen die structuur geven aan je website, zoals <header>, <nav>, <main> en <footer>. Hierdoor kan iemand die een screenreader gebruikt makkelijker door de website navigeren en bijvoorbeeld meteen naar de hoofdinhoud gaan.
+Dit zijn HTML-elementen die structuur geven aan je website, zoals `<header>`, `<nav>`, `<main>` en `<footer>`. Hierdoor kan iemand die een screenreader gebruikt makkelijker door de website navigeren en bijvoorbeeld meteen naar de hoofdinhoud gaan.
 
 Wat zijn heading elementen en hoe horen deze 'genest' te worden?
 
-Heading elementen zijn de verschillende kopjes op een website. Je begint met een <h1> als hoofdtitel, daarna gebruik je een <h2> voor de verschillende onderdelen en een <h3> voor de subkopjes. Het is belangrijk dat je geen niveaus overslaat. Dit heb ik ook toegepast op mijn eigen website.
+Heading elementen zijn de verschillende kopjes op een website. Je begint met een `<h1>` als hoofdtitel, daarna gebruik je een `<h2>` voor de verschillende onderdelen en een `<h3>` voor de subkopjes. Het is belangrijk dat je geen niveaus overslaat. Dit heb ik ook toegepast op mijn eigen website.
 
 Hoe ga jij met cookies om?
 
