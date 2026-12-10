@@ -160,6 +160,12 @@ Tijdens het coderen heb ik twee verschillende versies van mijn homepage gemaakt.
  </details>
  </details>
 
+<img src="./readme-images/retrosprint1.JPG" alt="Retrospect sprint 1">
+
+<img src="./readme-images/retrosprint1-2.JPG" alt="Retrospect sprint 1 vervolg">
+
+<img src="./readme-images/Zelfevaluatiesprint1.jpg" alt="Zelfevaluatie sprint 1">
+
  <details>
 <summary> <h1> Sprint 2 </h1> </summary>
 
