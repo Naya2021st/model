@@ -157,11 +157,34 @@ Tijdens het coderen heb ik twee verschillende versies van mijn homepage gemaakt.
 <img src="./readme-images/onepagelight.png" alt="Onepager light mode" width="400">
 <img src="./readme-images/onepagerdark.png" alt="Onepager dark mode" width="400">
 
+<p><strong>Retrospect sprint 1 </strong></p>
+
+Tijdens de retrospect hebben we teruggekeken op de afgelopen twee weken. We begonnen met een aantal tekenoefeningen en hebben daarna onze hoogte- en dieptepunten in kaart gebracht.
+
+Ik begon dit blok meteen met een idee voor mijn website, maar na de feedback moest ik toch op zoek naar een ander onderwerp. Uiteindelijk ben ik hier blij mee, omdat mijn huidige onderwerp veel beter bij mij past. Ik vond het in het begin ook spannend om te beginnen met coderen, maar toen ik eenmaal bezig was, viel het eigenlijk best mee en vond ik het juist leuk om te doen.
+
+Voor mijn metafoor heb ik gekozen voor kaarsen met verschillende vlammen, omdat dit ook aansluit bij het onderwerp van mijn Digital Garden. Elke vlam staat voor een ander moment in mijn proces. Ik begon met een klein vlammetje en eindigde met een brandende vlam vol vertrouwen.
+Tijdens mijn zelfevaluatie heb ik gereflecteerd op mijn ontwikkeling binnen de zes CMD-competenties. Ik ben tot nu toe tevreden met mijn voortgang. Door middel van moodboards, verschillende schetsen en feedbackmomenten ben ik uiteindelijk tot een onderwerp gekomen dat echt bij mij past.
+
+Omdat ik op de middelbare school informatica heb gehad, had ik al enige basiskennis van HTML en CSS. Door de opdrachten en lessen leer ik nu steeds meer nieuwe technieken die ik ook direct probeer toe te passen op mijn eigen website. Zo heb ik een responsive website gemaakt met een light en dark mode en heb ik een eigen styleguide opgesteld.
+
+Wat ik goed vind gaan, is dat ik mijn werk op tijd af heb, actief meedoe tijdens de lessen en opensta voor feedback. Een verbeterpunt voor mezelf is dat ik me niet altijd even goed voorbereid op de lessen. Hier wil ik tijdens de volgende sprint meer aandacht aan besteden.
+
+Mijn doel voor de volgende sprint is om mijn Digital Garden verder te ontwikkelen en de theorie uit de lessen steeds meer toe te passen op mijn eigen website.
+
 <img src="./readme-images/retrosprint1.JPG" alt="Retrospect sprint 1">
 
 <img src="./readme-images/retrosprint1-2.JPG" alt="Retrospect sprint 1 vervolg">
 
 <img src="./readme-images/Zelfevaluatiesprint1.jpg" alt="Zelfevaluatie sprint 1">
+
+<p><strong>Feedback sprint 1</strong></p>
+
+Tijdens mijn evaluatiegesprek heb ik feedback gekregen op zowel mijn code als de vormgeving van mijn website. Wat betreft mijn CSS kreeg ik als feedback dat ik mijn code beter kan nesten. Ik gebruikte veel losse en herhalende regels, terwijl ik door middel van nesting mijn code korter, overzichtelijker en beter gestructureerd kan maken. Hier wil ik tijdens de volgende sprint meer aandacht aan besteden.
+
+Wat betreft de vormgeving kreeg ik als feedback dat mijn website nog te simpel was. Een kaars zorgt voor warmte, gezelligheid en sfeer in een kamer, maar dit gevoel kwam nog niet genoeg terug in mijn website. Mijn website liet wel mijn verschillende kaarsen zien, maar straalde nog niet de sfeer uit die ik met mijn kaarsen wil overbrengen.
+
+Ik vond dit goede feedback, omdat ik zelf vooral bezig was met het presenteren van mijn kaarsen en minder met de beleving van de bezoeker. Tijdens de volgende sprint wil ik daarom opnieuw kijken naar mijn vormgeving, de plaatsing van mijn foto's, het kleurgebruik en de compositie. Ik wil ervoor zorgen dat mijn website niet alleen een showroom is, maar ook echt een bepaalde sfeer overbrengt.
 
  </details>
  </details>
