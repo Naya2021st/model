@@ -157,14 +157,14 @@ Tijdens het coderen heb ik twee verschillende versies van mijn homepage gemaakt.
 <img src="./readme-images/onepagelight.png" alt="Onepager light mode" width="400">
 <img src="./readme-images/onepagerdark.png" alt="Onepager dark mode" width="400">
 
- </details>
- </details>
-
 <img src="./readme-images/retrosprint1.JPG" alt="Retrospect sprint 1">
 
 <img src="./readme-images/retrosprint1-2.JPG" alt="Retrospect sprint 1 vervolg">
 
 <img src="./readme-images/Zelfevaluatiesprint1.jpg" alt="Zelfevaluatie sprint 1">
+
+ </details>
+ </details>
 
  <details>
 <summary> <h1> Sprint 2 </h1> </summary>
